@@ -1,1 +1,11 @@
-Open index.html in Google Chrome. The TLR PDF tab includes the blank editable sheet. Fill Setup and Advanced tabs, then press Generate Filled PDF. Data saves locally in the browser using localStorage. For the PDF engine to load, internet is needed once unless hosted online. Upload this whole folder to GitHub/Vercel for an online link.
+RC Setups local Chrome app
+
+Open index.html in Google Chrome.
+The TLR setup sheet PDF and header image are embedded directly into the HTML file.
+Data saves locally in each browser/device using localStorage.
+For PDF auto-fill, the app loads pdf-lib from a CDN, so Chrome needs internet access unless hosted with that library bundled.
+
+Tabs:
+- Setup: main RC setup entry.
+- TLR Sheet: preview the editable TLR sheet and export a filled PDF.
+- Saved: saved local setup versions.
